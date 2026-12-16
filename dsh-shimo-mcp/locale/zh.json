@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "石墨文档 MCP",
+    "description": "读取石墨文档/表格：列表、搜索、读工作表、查找行、导出 CSV。",
+    "detail": "docs/DETAIL.md"
+  }
+}
