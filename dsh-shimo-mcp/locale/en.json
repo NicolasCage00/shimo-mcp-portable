@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shimo Docs MCP",
+    "description": "Read Shimo documents and spreadsheets: list, search, read sheets, find rows, export CSV.",
+    "detail": "docs/DETAIL.md"
+  }
+}
