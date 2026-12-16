@@ -1,0 +1,15 @@
+# 运行 prepare_bundle.py 后，此文件会被重写为本机 Python 与脚本的绝对路径。
+# 首次安装请先在 shimo-mcp-portable 目录执行：
+#   python3 prepare_bundle.py      （Windows: py prepare_bundle.py）
+- insert:
+    - id: shimo-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: shimo
+        transport: stdio
+        command: python3
+        args:
+          - ./shimo_mcp_server.py
+        env:
+          SHIMO_MCP_HEADLESS: 'true'
+        failOnStartupError: true
